@@ -323,7 +323,6 @@
 ||mytrk.link^
 ||nelreports.net^
 ||new-adv.ozon.ru^
-||oneme.ru^
 ||pagead.l.google.com^
 ||partnerad.l.google.com^
 ||pixel.facebook.com^
@@ -339,8 +338,6 @@
 ||sentry.ozon.ru^
 ||sentry.viqeo.tv^
 ||sentry.wb.ru^
-||sferum-dev.ru^
-||sferum.ru^
 ||stats.music.xiaomi.com^
 ||target.my.com^
 ||telega.info^
